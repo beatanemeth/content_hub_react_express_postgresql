@@ -1,5 +1,5 @@
 {
-  "name": "content-hub-react-express-postgresql",
+  "name": "content_hub_react_express_postgresql",
   "version": "0.3.0",
   "private": true,
   "scripts": {
