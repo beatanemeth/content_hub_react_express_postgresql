@@ -101,6 +101,7 @@ Update this tree whenever a file or folder is added.
 ├── .prettierrc.json     # Prettier options and plugins
 ├── CLAUDE.md
 ├── docker-compose.yaml  # the PostgreSQL 18 container
+├── LICENSE              # MIT License for the code; db/seed/, docs/, .claude/ and CLAUDE.md are excluded
 ├── NOTES.md             # build log: commands, files, checks, in build order
 ├── package-lock.json
 ├── package.json         # Prettier, Husky and lint-staged for the whole repository; the Volta pin

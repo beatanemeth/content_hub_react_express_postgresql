@@ -14,9 +14,9 @@ This is a learning project to understand how an **Express** server is set up, in
 
 Each version is built in phases: see the [backend roadmap](docs/claude/evolution_roadmap_backend.md) and the [frontend roadmap](docs/claude/evolution_roadmap_frontend.md).
 
-- **v0.1.0:** API endpoint development with in-memory storage, tested through the REST Client extension in VS Code (`backend/blog.http`). [Release notes](https://github.com/beatanemeth/content-hub-react-express-postgresql/releases/tag/v0.1.0) · [Browse the code](https://github.com/beatanemeth/content-hub-react-express-postgresql/tree/9c238f2b5089c4416adb41e105afadceb13cafc1)
-- **v0.2.0:** PostgreSQL integration. [Release notes](https://github.com/beatanemeth/content-hub-react-express-postgresql/releases/tag/v0.2.0) · [Browse the code](https://github.com/beatanemeth/content-hub-react-express-postgresql/tree/819c4c31e0228b751f08021138e023f073213542)
-- **v0.3.0:** simple frontend with React. [Release notes](https://github.com/beatanemeth/content-hub-react-express-postgresql/releases/tag/v0.3.0) · Browse the code on the `main` branch
+- **v0.1.0:** API endpoint development with in-memory storage, tested through the REST Client extension in VS Code (`backend/blog.http`). [Release notes](https://github.com/beatanemeth/content_hub_react_express_postgresql/releases/tag/v0.1.0) · [Browse the code](https://github.com/beatanemeth/content_hub_react_express_postgresql/tree/9c238f2b5089c4416adb41e105afadceb13cafc1)
+- **v0.2.0:** PostgreSQL integration. [Release notes](https://github.com/beatanemeth/content_hub_react_express_postgresql/releases/tag/v0.2.0) · [Browse the code](https://github.com/beatanemeth/content_hub_react_express_postgresql/tree/819c4c31e0228b751f08021138e023f073213542)
+- **v0.3.0:** simple frontend with React. [Release notes](https://github.com/beatanemeth/content_hub_react_express_postgresql/releases/tag/v0.3.0) · Browse the code on the `main` branch
 
 <br>
 
@@ -108,3 +108,14 @@ _Note: the next three images were taken at different zoom levels, so that each p
 ![Edit blog post](docs/assets/ui_snapshots/04_blog_edit_post.png)
 
 ![Create blog post](docs/assets/ui_snapshots/05_blog_create_post.png)
+
+<br>
+
+## Licence
+
+The code is released under the [MIT License](LICENSE). The MIT License does not cover these folders and files; all rights to their content are reserved:
+
+- `db/seed/`
+- `docs/`
+- `.claude/`
+- `CLAUDE.md`
